@@ -88,8 +88,7 @@ header nav {
     display: flex;
     gap: 25px;
     width: 100%;
-    align-items: stretch;
-    margin-bottom: 25px;
+    align-items: stretch;  
 }
 
 .tekst-box,
@@ -364,7 +363,7 @@ footer a:hover {
 }
 
 .Vlecky-box img {
-    height: 200px;
+    height: 300px;
     width: 100%;
     object-fit: cover;
     border-radius: 8px;
@@ -612,7 +611,219 @@ tr:hover td {
     }
 }
 
+body {
+    background-color: #F1F5F9;
+    color: #0F172A;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Dark Mode */
+body.dark-mode, #DarkModeButton {
+    background-color: #0F172A;
+    color: rgb(16, 230, 219);
+    transition: background-color 0.3s, color 0.3s;
+}
+
 #overmij-hobbies {
     display: flex;
     object-fit: fill;
+}
+
+#Tijden {
+    text-align: center;
+    font-size: 50px;
+    margin: 0;
+}
+
+#Countdown {
+    text-align: center;
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+/* Hamburger menu */
+
+/* Hamburger menu */
+
+.menu-knop {
+    display: block;
+    background-color: #1E293B;
+    color: #FFFFFF;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.menu-knop, ronde-afbeelding {
+    display: flex; 
+    align-items: center;
+}
+/* Navigatielinks */
+
+.nav-links {
+    display: none;
+    background-color: #0F172A;
+    padding: 15px;
+    margin: 0;
+    list-style: none;
+    border-radius: 8px;
+}
+
+/* Menu openen */
+
+.nav-links.menu-open {
+    display: block;
+}
+
+/* Links */
+
+.nav-links li {
+    width: 100%;
+    margin: 8px 0;
+    padding: 12px;
+    background-color: #1E293B;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+
+.menu-knop:hover {
+    background-color: #38BDF8;
+    color: #0F172A;
+}
+
+/* Navigatielinks */
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #0F172A;
+    padding: 15px;
+    margin: 0;
+    list-style: none;
+    border-radius: 8px;
+}
+
+/* Menu openen */
+
+.nav-links.menu-open {
+    display: block;
+    animation: menuOpen 0.3s ease;
+}
+
+/* Animatie */
+
+@keyframes menuOpen {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Navigatieknoppen */
+
+.nav-links li {
+    width: 100%;
+    margin: 8px 0;
+    padding: 12px;
+    background-color: #1E293B;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.nav-links li:hover {
+    background-color: #38BDF8;
+}
+
+.nav-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links li:hover a {
+    color: #0F172A;
+}
+
+/* Mobiele schermen */
+@media screen and (max-width: 768px) {
+
+    /* Algemene website */
+    .website-box {
+        width: 100%;
+        padding: 15px;
+    }
+
+    /* Navigatie */
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Afbeeldingen */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Kopteksten */
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    /* Tabellen */
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    /* Formulieren */
+    input,
+    textarea,
+    button {
+        max-width: 100%;
+    }
+
+}
+
+/* Kleine mobiele schermen */
+@media screen and (max-width: 480px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .website-box {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
 }
